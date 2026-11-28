@@ -1,0 +1,17 @@
+# Dataset files
+data/*.csv
+data/*.zip
+
+# Saved machine learning models
+outputs/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# VS Code settings
+.vscode/
